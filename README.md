@@ -1,6 +1,6 @@
 # Lumia 1520 (RM-937) 联通 + 电信 双网 4G VoLTE 复现包（v1.3）
 
-**简体中文** | **[English](README_EN.md)**
+**简体中文** | **[English](README_EN.md)** | **[📺 B 站实机演示与部署视频 (BV16w2nzsEgB)](https://www.bilibili.com/video/BV16w2nzsEgB/)**
 
 > **全网首发：mdl0412** ｜ **永久免费开源，严禁任何形式倒卖或收费打包！**
 >
