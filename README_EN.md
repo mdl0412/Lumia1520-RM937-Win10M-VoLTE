@@ -1,6 +1,6 @@
 # Lumia 1520 (RM-937) 4G VoLTE Kit for China Unicom & China Telecom (v1.3)
 
-**[简体中文](README.md)** | **English**
+**[简体中文](README.md)** | **English** | **[📺 Demo & Tutorial Video on Bilibili (BV16w2nzsEgB)](https://www.bilibili.com/video/BV16w2nzsEgB/)**
 
 > **Author: mdl0412** | **100% Free & Open Source — Strictly No Reselling!**
 >
